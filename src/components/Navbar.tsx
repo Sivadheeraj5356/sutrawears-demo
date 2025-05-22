@@ -18,6 +18,8 @@ const Navbar = () => {
   const isMobile = useIsMobile();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [hoveredCategory, setHoveredCategory] = useState<string | null>(null);
+  // Mock cart count - in a real app, this would be managed through context or state management
+  const cartCount = 3;
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
@@ -110,12 +112,14 @@ const Navbar = () => {
             <Button variant="ghost" size="icon">
               <Heart size={20} />
             </Button>
-            <Button variant="ghost" size="icon" className="relative">
-              <ShoppingBag size={20} />
-              <span className="absolute top-0 right-0 bg-sutrawears-main text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">
-                0
-              </span>
-            </Button>
+            <Link to="/cart">
+              <Button variant="ghost" size="icon" className="relative">
+                <ShoppingBag size={20} />
+                <span className="absolute top-0 right-0 bg-sutrawears-main text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">
+                  {cartCount}
+                </span>
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

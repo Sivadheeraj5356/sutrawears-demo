@@ -11,6 +11,7 @@ import WomenCategory from "./pages/categories/WomenCategory";
 import KidsCategory from "./pages/categories/KidsCategory";
 import TopwearCategory from "./pages/categories/TopwearCategory";
 import BottomwearCategory from "./pages/categories/BottomwearCategory";
+import Cart from "./pages/Cart";
 import { useState } from "react";
 
 const App = () => {
@@ -30,6 +31,7 @@ const App = () => {
             <Route path="/kids" element={<KidsCategory />} />
             <Route path="/topwear" element={<TopwearCategory />} />
             <Route path="/bottomwear" element={<BottomwearCategory />} />
+            <Route path="/cart" element={<Cart />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
