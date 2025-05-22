@@ -124,16 +124,43 @@
   .btn-accent {
     @apply bg-threadverse-green hover:bg-opacity-90 text-threadverse-dark font-medium rounded-md transition-all;
   }
+}
 
-  .category-card {
-    @apply relative overflow-hidden rounded-lg transition-all duration-300 group;
-  }
+/* Modified category card classes to not use @apply with group utility */
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  transition-property: all;
+  transition-duration: 300ms;
+}
 
-  .category-card-image {
-    @apply w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105;
-  }
+.category-card-image {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  transition-property: transform;
+  transition-duration: 300ms;
+}
 
-  .category-card-title {
-    @apply absolute inset-0 flex items-center justify-center bg-threadverse-dark bg-opacity-40 text-threadverse-light font-bold text-xl transition-all group-hover:bg-opacity-60;
-  }
+/* Use direct CSS for the group hover effect */
+.category-card:hover .category-card-image {
+  transform: scale(1.05);
+}
+
+.category-card-title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(18, 18, 18, 0.4);
+  color: #FFF9F0;
+  font-weight: 700;
+  font-size: 1.25rem;
+  transition-property: all;
+}
+
+.category-card:hover .category-card-title {
+  background-color: rgba(18, 18, 18, 0.6);
 }
