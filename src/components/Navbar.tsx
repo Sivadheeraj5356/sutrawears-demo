@@ -34,7 +34,7 @@ const Navbar = () => {
 
   return (
     <header className="relative z-50">
-      <div className="bg-threadverse-purple text-white py-2">
+      <div className="bg-sutrawears-main text-white py-2">
         <div className="container flex justify-between items-center">
           <div className="flex items-center space-x-4">
             <span className="hidden md:inline">🇮🇳 India</span>
@@ -58,7 +58,7 @@ const Navbar = () => {
               </Button>
             )}
             <Link to="/" className="mr-6">
-              <h1 className="text-2xl font-bold text-threadverse-purple">ThreadVerse</h1>
+              <h1 className="text-2xl font-bold text-sutrawears-main">SutraWears</h1>
             </Link>
             
             {!isMobile && (
@@ -83,7 +83,7 @@ const Navbar = () => {
                             <Link 
                               key={sub}
                               to={`/${category.name.toLowerCase()}/${sub.toLowerCase().replace(' ', '-')}`}
-                              className="hover:text-threadverse-purple text-sm"
+                              className="hover:text-sutrawears-main text-sm"
                             >
                               {sub}
                             </Link>
@@ -112,7 +112,7 @@ const Navbar = () => {
             </Button>
             <Button variant="ghost" size="icon" className="relative">
               <ShoppingBag size={20} />
-              <span className="absolute top-0 right-0 bg-threadverse-purple text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">
+              <span className="absolute top-0 right-0 bg-sutrawears-main text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">
                 0
               </span>
             </Button>

@@ -42,7 +42,7 @@ const ProductCard = ({
           )}
           
           {originalPrice && (
-            <div className="absolute top-2 right-2 bg-threadverse-pink text-threadverse-dark px-2 py-1 rounded-md text-xs font-semibold">
+            <div className="absolute top-2 right-2 bg-sutrawears-pink text-sutrawears-dark px-2 py-1 rounded-md text-xs font-semibold">
               {discount}% OFF
             </div>
           )}
@@ -58,10 +58,10 @@ const ProductCard = ({
               isHovered ? 'opacity-100' : 'opacity-0'
             }`}
           >
-            <Button size="sm" className="bg-white text-threadverse-dark hover:bg-threadverse-light">
+            <Button size="sm" className="bg-white text-sutrawears-dark hover:bg-sutrawears-light">
               Quick View
             </Button>
-            <Button size="sm" className="bg-threadverse-purple hover:bg-opacity-90">
+            <Button size="sm" className="bg-sutrawears-main hover:bg-opacity-90">
               <ShoppingBag size={16} className="mr-1" /> Add to Bag
             </Button>
           </div>
@@ -72,13 +72,13 @@ const ProductCard = ({
           <h3 className="font-medium text-lg mb-1 line-clamp-1">{name}</h3>
           <div className="flex items-center justify-between">
             <div className="flex items-center">
-              <span className="font-bold text-threadverse-purple">₹{price}</span>
+              <span className="font-bold text-sutrawears-main">₹{price}</span>
               {originalPrice && (
                 <span className="text-gray-500 line-through ml-2 text-sm">₹{originalPrice}</span>
               )}
             </div>
             <Button variant="ghost" size="icon" className="h-8 w-8">
-              <Heart size={18} className="text-gray-500 hover:text-threadverse-pink transition-colors" />
+              <Heart size={18} className="text-gray-500 hover:text-sutrawears-pink transition-colors" />
             </Button>
           </div>
         </div>

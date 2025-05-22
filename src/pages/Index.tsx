@@ -1,5 +1,4 @@
-
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import ProductGrid from '@/components/ProductGrid';
@@ -9,7 +8,7 @@ import Footer from '@/components/Footer';
 
 const Index = () => {
   // Set a target date for the countdown (3 days from now)
-  const targetDate = new useState(() => {
+  const targetDate = useState(() => {
     const date = new Date();
     date.setDate(date.getDate() + 3);
     date.setHours(23, 59, 59, 0);
@@ -192,7 +191,7 @@ const Index = () => {
           categories={categories}
         />
         
-        <div className="py-12 bg-threadverse-purple bg-opacity-10">
+        <div className="py-12 bg-sutrawears-main bg-opacity-10">
           <div className="container">
             <div className="text-center mb-8">
               <h2 className="text-2xl md:text-3xl font-bold mb-2">SHOP BY VIBES</h2>
@@ -211,7 +210,7 @@ const Index = () => {
                     alt={vibe.name}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-threadverse-dark to-transparent opacity-70"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-sutrawears-dark to-transparent opacity-70"></div>
                   <div className="absolute bottom-0 left-0 right-0 p-6">
                     <h3 className="text-xl font-bold text-white">{vibe.name}</h3>
                     <span className="inline-block mt-2 text-white text-sm border-b border-white pb-1 transition-all group-hover:pb-2">
@@ -230,7 +229,7 @@ const Index = () => {
           products={trendingProducts} 
         />
         
-        <section className="py-12 bg-threadverse-dark text-white">
+        <section className="py-12 bg-sutrawears-dark text-white">
           <div className="container">
             <div className="text-center mb-8">
               <h2 className="text-2xl md:text-3xl font-bold mb-2">JOIN THE HYPE</h2>
@@ -239,7 +238,7 @@ const Index = () => {
             
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
               {[...Array(6)].map((_, index) => (
-                <div key={index} className="aspect-square bg-threadverse-purple bg-opacity-20 overflow-hidden">
+                <div key={index} className="aspect-square bg-sutrawears-main bg-opacity-20 overflow-hidden">
                   <img 
                     src="/public/placeholder.svg" 
                     alt={`Instagram post ${index + 1}`}
@@ -251,12 +250,12 @@ const Index = () => {
             
             <div className="text-center mt-6">
               <a 
-                href="https://instagram.com/threadverse" 
+                href="https://instagram.com/sutrawears" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="inline-block px-6 py-3 border border-white rounded-md hover:bg-white hover:text-threadverse-dark transition-colors"
+                className="inline-block px-6 py-3 border border-white rounded-md hover:bg-white hover:text-sutrawears-dark transition-colors"
               >
-                @threadverse
+                @sutrawears
               </a>
             </div>
           </div>

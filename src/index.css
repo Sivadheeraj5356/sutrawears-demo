@@ -17,7 +17,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 240 10% 3.9%;
 
-    --primary: 271 76% 53%;
+    --primary: 29 56% 78%;
     --primary-foreground: 0 0% 98%;
 
     --secondary: 351 100% 80%;
@@ -34,7 +34,7 @@
 
     --border: 240 5.9% 90%;
     --input: 240 5.9% 90%;
-    --ring: 271 76% 53%;
+    --ring: 29 56% 78%;
 
     --radius: 0.5rem;
 
@@ -45,7 +45,7 @@
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-ring: 29 56% 78%;
   }
 
   .dark {
@@ -58,7 +58,7 @@
     --popover: 240 10% 3.9%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 271 76% 53%;
+    --primary: 29 56% 78%;
     --primary-foreground: 0 0% 98%;
 
     --secondary: 351 100% 80%;
@@ -75,16 +75,16 @@
 
     --border: 240 3.7% 15.9%;
     --input: 240 3.7% 15.9%;
-    --ring: 271 76% 53%;
+    --ring: 29 56% 78%;
     
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 271 76% 53%;
+    --sidebar-primary: 29 56% 78%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 240 3.7% 15.9%;
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 271 76% 53%;
+    --sidebar-ring: 29 56% 78%;
   }
 }
 
@@ -98,7 +98,7 @@
   }
 
   .nav-link {
-    @apply relative hover:text-threadverse-purple after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-threadverse-purple after:transition-all hover:after:w-full;
+    @apply relative hover:text-sutrawears-main after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-sutrawears-main after:transition-all hover:after:w-full;
   }
 
   .product-card {
@@ -106,7 +106,7 @@
   }
 
   .product-card-badge {
-    @apply absolute top-2 left-2 bg-threadverse-purple text-white px-2 py-1 rounded-md text-xs font-semibold;
+    @apply absolute top-2 left-2 bg-sutrawears-main text-white px-2 py-1 rounded-md text-xs font-semibold;
   }
 
   .product-card-image {
@@ -114,15 +114,15 @@
   }
 
   .btn-primary {
-    @apply bg-threadverse-purple hover:bg-opacity-90 text-white font-medium rounded-md transition-all;
+    @apply bg-sutrawears-main hover:bg-opacity-90 text-white font-medium rounded-md transition-all;
   }
 
   .btn-secondary {
-    @apply bg-threadverse-pink hover:bg-opacity-90 text-threadverse-dark font-medium rounded-md transition-all;
+    @apply bg-sutrawears-pink hover:bg-opacity-90 text-sutrawears-dark font-medium rounded-md transition-all;
   }
 
   .btn-accent {
-    @apply bg-threadverse-green hover:bg-opacity-90 text-threadverse-dark font-medium rounded-md transition-all;
+    @apply bg-sutrawears-green hover:bg-opacity-90 text-sutrawears-dark font-medium rounded-md transition-all;
   }
 }
 

@@ -11,7 +11,7 @@ const HeroSection = () => {
       title: "LAUNCHING AT MIDNIGHT",
       subtitle: "ONLY FOR OUR MEMBERS",
       cta: "Join Now",
-      bgColor: "bg-threadverse-dark",
+      bgColor: "bg-sutrawears-dark",
       textColor: "text-white",
       image: "/public/placeholder.svg"
     },
@@ -19,16 +19,16 @@ const HeroSection = () => {
       title: "NEW SUMMER COLLECTION",
       subtitle: "Vibrant Colors, Fresh Styles",
       cta: "Shop Now",
-      bgColor: "bg-threadverse-pink bg-opacity-20",
-      textColor: "text-threadverse-dark",
+      bgColor: "bg-sutrawears-pink bg-opacity-20",
+      textColor: "text-sutrawears-dark",
       image: "/public/placeholder.svg"
     },
     {
       title: "COLLEGE ESSENTIALS",
       subtitle: "Perfect for Campus Life",
       cta: "Get the Look",
-      bgColor: "bg-threadverse-purple bg-opacity-15",
-      textColor: "text-threadverse-purple",
+      bgColor: "bg-sutrawears-main bg-opacity-15",
+      textColor: "text-sutrawears-dark",
       image: "/public/placeholder.svg"
     }
   ];
@@ -58,7 +58,7 @@ const HeroSection = () => {
               <p className="text-xl md:text-2xl">{slide.subtitle}</p>
               <Button 
                 className={`mt-4 py-6 px-8 rounded-md ${
-                  slide.bgColor.includes('dark') ? 'bg-threadverse-purple' : 'bg-threadverse-dark'
+                  slide.bgColor.includes('dark') ? 'bg-sutrawears-main' : 'bg-sutrawears-dark'
                 } hover:bg-opacity-90`}
               >
                 {slide.cta} <ArrowRight className="ml-2" size={16} />
@@ -81,7 +81,7 @@ const HeroSection = () => {
             key={index}
             onClick={() => setCurrentSlide(index)}
             className={`w-3 h-3 rounded-full ${
-              index === currentSlide ? "bg-threadverse-purple" : "bg-gray-300"
+              index === currentSlide ? "bg-sutrawears-main" : "bg-gray-300"
             }`}
             aria-label={`Go to slide ${index + 1}`}
           />

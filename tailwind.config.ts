@@ -63,9 +63,9 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-        // ThreadVerse custom colors
-        'threadverse': {
-          purple: '#8A2BE2',
+        // SutraWears custom colors
+        'sutrawears': {
+          main: '#e5c2a7',
           pink: '#FF9AA2',
           green: '#00FF7F',
           dark: '#121212',
