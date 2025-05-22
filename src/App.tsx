@@ -11,28 +11,32 @@ import WomenCategory from "./pages/categories/WomenCategory";
 import KidsCategory from "./pages/categories/KidsCategory";
 import TopwearCategory from "./pages/categories/TopwearCategory";
 import BottomwearCategory from "./pages/categories/BottomwearCategory";
+import { useState } from "react";
 
-const queryClient = new QueryClient();
-
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/men" element={<MenCategory />} />
-          <Route path="/women" element={<WomenCategory />} />
-          <Route path="/kids" element={<KidsCategory />} />
-          <Route path="/topwear" element={<TopwearCategory />} />
-          <Route path="/bottomwear" element={<BottomwearCategory />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
+const App = () => {
+  // Create a client
+  const [queryClient] = useState(() => new QueryClient());
+  
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        <BrowserRouter>
+          <Routes>
+            <Route path="/" element={<Index />} />
+            <Route path="/men" element={<MenCategory />} />
+            <Route path="/women" element={<WomenCategory />} />
+            <Route path="/kids" element={<KidsCategory />} />
+            <Route path="/topwear" element={<TopwearCategory />} />
+            <Route path="/bottomwear" element={<BottomwearCategory />} />
+            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </BrowserRouter>
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+};
 
 export default App;
