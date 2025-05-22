@@ -22,14 +22,14 @@ const Navbar = () => {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
   const categories = [
-    { name: 'WOMEN', subcategories: ['Tops', 'Dresses', 'Bottoms', 'Accessories'] },
-    { name: 'MEN', subcategories: ['T-Shirts', 'Shirts', 'Bottoms', 'Oversized Fits'] },
-    { name: 'KIDS', subcategories: ['Boys', 'Girls', 'Infants', 'Teens'] },
-    { name: 'SUMMER COLLECTION', subcategories: ['Beach Wear', 'Light Fabrics', 'Hats & Caps'] },
-    { name: 'TOPWEAR', subcategories: ['All T-Shirts', 'Oversized T-Shirts', 'Shirts', 'Polos'] },
-    { name: 'BOTTOMWEAR', subcategories: ['Joggers', 'Shorts', 'Jeans', 'Pants'] },
-    { name: 'BESTSELLERS', subcategories: ['Top Rated', 'Most Reviewed', 'Staff Picks'] },
-    { name: 'FOOTWEAR', subcategories: ['Sneakers', 'Slides', 'Socks', 'Sports'] }
+    { name: 'WOMEN', link: '/women', subcategories: ['Tops', 'Dresses', 'Bottoms', 'Accessories'] },
+    { name: 'MEN', link: '/men', subcategories: ['T-Shirts', 'Shirts', 'Bottoms', 'Oversized Fits'] },
+    { name: 'KIDS', link: '/kids', subcategories: ['Boys', 'Girls', 'Infants', 'Teens'] },
+    { name: 'SUMMER COLLECTION', link: '/summer', subcategories: ['Beach Wear', 'Light Fabrics', 'Hats & Caps'] },
+    { name: 'TOPWEAR', link: '/topwear', subcategories: ['All T-Shirts', 'Oversized T-Shirts', 'Shirts', 'Polos'] },
+    { name: 'BOTTOMWEAR', link: '/bottomwear', subcategories: ['Joggers', 'Shorts', 'Jeans', 'Pants'] },
+    { name: 'BESTSELLERS', link: '/bestsellers', subcategories: ['Top Rated', 'Most Reviewed', 'Staff Picks'] },
+    { name: 'FOOTWEAR', link: '/footwear', subcategories: ['Sneakers', 'Slides', 'Socks', 'Sports'] }
   ];
 
   return (
@@ -71,7 +71,7 @@ const Navbar = () => {
                     onMouseLeave={() => setHoveredCategory(null)}
                   >
                     <Link 
-                      to={`/${category.name.toLowerCase()}`} 
+                      to={category.link} 
                       className="nav-link font-medium flex items-center"
                     >
                       {category.name} <ChevronDown size={16} className="ml-1" />
@@ -82,7 +82,7 @@ const Navbar = () => {
                           {category.subcategories.map((sub) => (
                             <Link 
                               key={sub}
-                              to={`/${category.name.toLowerCase()}/${sub.toLowerCase().replace(' ', '-')}`}
+                              to={`${category.link}/${sub.toLowerCase().replace(' ', '-')}`}
                               className="hover:text-sutrawears-main text-sm"
                             >
                               {sub}
@@ -132,7 +132,7 @@ const Navbar = () => {
               {categories.map((category) => (
                 <div key={category.name} className="border-b pb-2">
                   <Link 
-                    to={`/${category.name.toLowerCase()}`} 
+                    to={category.link} 
                     className="font-medium block py-1"
                   >
                     {category.name}
@@ -141,7 +141,7 @@ const Navbar = () => {
                     {category.subcategories.map((sub) => (
                       <Link 
                         key={sub}
-                        to={`/${category.name.toLowerCase()}/${sub.toLowerCase().replace(' ', '-')}`}
+                        to={`${category.link}/${sub.toLowerCase().replace(' ', '-')}`}
                         className="text-sm text-gray-600 py-1"
                       >
                         {sub}

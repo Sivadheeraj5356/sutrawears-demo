@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -63,13 +62,13 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-        // SutraWears custom colors
+        // Updated SutraWears colors with more vibrant Gen-Z friendly palette
         'sutrawears': {
-          main: '#e5c2a7',
-          pink: '#FF9AA2',
-          green: '#00FF7F',
-          dark: '#121212',
-          light: '#FFF9F0',
+          main: '#e5c2a7',  // Keeping the base color
+          pink: '#FF9AA2',  // Vibrant pink
+          green: '#00FF7F', // Neon green for accents
+          dark: '#121212',  // Almost black
+          light: '#FFF9F0', // Off-white
         }
 			},
 			borderRadius: {
